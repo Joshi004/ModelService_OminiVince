@@ -1,0 +1,20 @@
+# vLLM and dependencies for Qwen3-Omni-30B
+vllm>=0.6.0
+transformers>=4.40.0
+accelerate>=0.30.0
+torch>=2.3.0
+
+# OmniVinci dependencies
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+python-multipart>=0.0.6
+huggingface-hub>=0.19.0
+Pillow>=10.0.0
+av>=10.0.0
+einops>=0.7.0
+timm>=0.9.0
+numpy>=1.24.0
+scipy>=1.11.0
+librosa>=0.10.0
+soundfile>=0.12.0
+requests>=2.31.0
